@@ -37,5 +37,5 @@ Needed permission to use: cc-essentials.signs.feed.use
 
 The Spawn sign is a sign which teleport to the spawn the user. Sign example:  
 [Spawn]   
-Needed permission to create: cc-essentials.signs.feed.place  
-Needed permission to use: cc-essentials.signs.feed.use  
+Needed permission to create: cc-essentials.signs.spawn.place  
+Needed permission to use: cc-essentials.signs.spawn.use  
