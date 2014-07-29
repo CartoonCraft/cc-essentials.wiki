@@ -32,3 +32,10 @@ The Feed sign is a sign which feed the user. Sign example:
 [Feed]   
 Needed permission to create: cc-essentials.signs.feed.place  
 Needed permission to use: cc-essentials.signs.feed.use  
+
+## Spawn
+
+The Spawn sign is a sign which teleport to the spawn the user. Sign example:  
+[Spawn]   
+Needed permission to create: cc-essentials.signs.feed.place  
+Needed permission to use: cc-essentials.signs.feed.use  
