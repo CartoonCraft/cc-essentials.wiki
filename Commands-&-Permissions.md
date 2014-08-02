@@ -24,6 +24,9 @@ permission: op or cc-essentials.broadcast.
 * /tell | /whisp | /whisper | /t | /w | /pm | /mp | /msg : Send a message to a player.
 permission: cc-essentials.tell.
 
+* /r : Reply to the latest message received.
+permission: based on /tell's one.
+
 * /kick : Kick a player, with reason.
 permission: op or cc-essentials.kick.
 
@@ -55,4 +58,7 @@ permission: op or cc-essentials.gamemode.
 permission: op or cc-essentials.isingod
 
 * /roll | /rand | /random : Give you a number between 1 and 100 or a range if you give it.
+permission: cc-essentials.roll
+
+* /life | /health : Give you the given player's (or yourself) health.
 permission: cc-essentials.roll
