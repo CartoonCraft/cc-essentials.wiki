@@ -12,9 +12,18 @@ Goals:
 
 - Less copy-paste (take a look at TellCommand class... LOLOLOLOLOL)
 
+- Easy add of complex commands and modules with the extensibility and flexibility of the new library, and its simple permissions system
+
+- Rewrite almost all commands to make them use the power of the new library!
+
 
 # What is done
 
 - Changed cc-essentials-plugin package name
 - Moved cc-essentials-plugin/CCCommand to cc-essentials-lib/CCEssentialsLibrary, made all methods static
 - Config files are now named with UUIDs
+- New permissions sytem (with custom JavaPlugin class)
+- Player wrapper class
+- Rewrote commands :
+    * TellCommand
+    * ReplyCommand
