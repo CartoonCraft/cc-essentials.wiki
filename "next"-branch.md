@@ -24,6 +24,9 @@ Goals:
 - Config files are now named with UUIDs
 - New permissions sytem (with custom JavaPlugin class)
 - Player wrapper class
-- Rewrote commands :
-    * TellCommand
-    * ReplyCommand
+- Rewrote ALL commands
+
+# What needs to be done
+
+- Add y-rot and x-rot arguments to /tp (and /tpall?) command(s), see Minecraftwiki Commands page
+- Test /tp and /tpall
